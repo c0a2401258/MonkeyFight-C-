@@ -246,14 +246,24 @@ int main(int argc,char* argv[])
 
 
                     //ホーム → ゲーム
-                    if(scene == HOME)
-                    {
-                        scene = GAME;
+                if(scene == HOME)
+                {
+                    scene = GAME;
 
-                        playerRect.x = 100;
-                        playerRect.y = 500;
-                    }
+                    //プレイヤー初期化
+                    playerRect.x = 100;
+                    playerRect.y = 500;
 
+                    velocityY = 0;
+                    jump = false;
+
+
+                    //樽初期化
+                    barrelRect.x = 200;
+                    barrelRect.y = 500;
+
+                    barrelSpeed = 2;
+                }
 
 
                     //クリア → ホーム
